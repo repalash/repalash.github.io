@@ -1,0 +1,95 @@
+# Palash Bansal (repalash.com)
+
+> Palash Bansal's notes and projects: real-time 3D for the web (threepipe, WebGi, 3dviewer.dev), backends on Cloudflare Workers (teenybase) and tools for AI agents (Agent Socket, jetdiff).
+
+Every post has a Markdown copy: add `.md` to its URL (for example https://repalash.com/blog/threejs-cloudflare-worker.md). Each copy starts with the title, a one-line summary, the author, the dates and the canonical URL.
+
+## Pages
+- [About](https://repalash.com/about): who Palash Bansal is and what he works on
+- [Projects](https://repalash.com/projects): current and earlier projects with links
+- [Writing](https://repalash.com/blog): every post and short note by year, with tags
+- [RSS](https://repalash.com/rss.xml): the feed, with full posts
+- [Search index](https://repalash.com/search.json): every post, note, tag, project and page as JSON (title, URL, kind)
+
+## Posts
+- [Interactive lerp animations](https://repalash.com/blog/interactive-lerp-animation.md): Interpolate from the current value toward a target instead of a fixed start, so interactive animations need no start state; with threepipe code for numbers, textures and materials.
+- [Cloudflare Workers DOM polyfill for three.js](https://repalash.com/blog/threejs-cloudflare-worker.md): DOM polyfills (document, canvas, image, FileReader, blob URLs) that let three.js and threepipe import files and export glTF inside a Cloudflare Worker, without rendering.
+- [Monaco Editor(VSCode) Notes](https://repalash.com/blog/monaco-editor-notes.md): Notes on embedding Monaco Editor in the browser: AMD loading from a CDN, TypeScript compile and go-to-definition, npm types from tarballs, file tabs and TextMate highlighting.
+- [Cloudflare SaaS setup](https://repalash.com/blog/cloudflare-saas-setup.md): Step-by-step setup of Cloudflare for SaaS custom hostnames: fallback origin, a Worker as origin (use a */* route), CNAME target, and options for customers' apex domains.
+- [Setup Logging for Google Cloud Storage Buckets](https://repalash.com/blog/google-cloud-storage-logging.md): gcloud commands to enable access logging on a Google Cloud Storage bucket: create a log bucket, grant write access, enable logging, download the CSV logs, set cache-control.
+- [Refresh Tokens in JWT Authentication](https://repalash.com/blog/jwt-refresh-tokens.md): How Firebase, Supabase, AWS Cognito, PocketBase and Auth0 handle JWT refresh tokens and sessions (lifetimes, revocation, reuse detection), and the plan for Teenybase.
+- [Automatic R2 backup and versioning](https://repalash.com/blog/cloudflare-r2-backup-version.md): Automatic R2 backups with versions: bucket notifications feed a Cloudflare Queue, and a Worker copies each new object to a timestamped key in a backup bucket.
+- [Zoom to a point in threejs orbit controls](https://repalash.com/blog/threejs-orbit-zoom-to-point.md): Move the OrbitControls target as the camera zooms in so the lower part of a tall model (a pendant on a chain) stays in view, with damping support, in threepipe or webgi.
+- [glTF Timeline Markers extension and Blender add-on](https://repalash.com/blog/gltf-timeline-markers-extension-blender.md): A Blender add-on and glTF extension (WEBGI_animation_markers) that export timeline markers and their camera bindings, plus a three.js GLTFLoader plugin that reads them.
+
+## Short notes
+- [JS Array Proxy](https://repalash.com/blog/js-array-proxy.md): A JavaScript Proxy that exposes another array's elements as a live array, with the get and has traps needed for length, indexing and methods like every and forEach.
+- [AI App/Website Builders](https://repalash.com/blog/ai-app-builders.md): A short list of AI app and website builders (v0, srcbook, StackBlitz, bolt, lovable, replit), with my verdict that none of them really work.
+- [Routing SPA files hosted in buckets](https://repalash.com/blog/spa-routing-buckets.md): To serve a single-page app with history API routing from an S3-style bucket, upload the app as 404.html so every path loads the same HTML file.
+- [Cloudflare Workers Emscripten WASM](https://repalash.com/blog/cloudflare-worker-emcc-wasm.md): Run Emscripten-compiled WASM such as the Draco encoder in a Cloudflare Worker by importing the .wasm file and passing it to the module through instantiateWasm.
+- [Simple iframe bridge](https://repalash.com/blog/iframe-bridge.md): A small TypeScript bridge for request/response calls between a page and an iframe over postMessage, with an init handshake, timeouts and an action map inside the iframe.
+- [Workaround for SVG texture loading black in three.js](https://repalash.com/blog/threejs-svg-texture-black.md): SVG textures without width and height load black in WebGL since April 2025; this three.js loader rasterizes the SVG to a canvas and uses it as a CanvasTexture.
+- [Resend API Notes](https://repalash.com/blog/resend-api.md): Resend API snippets: sending an email with curl, verifying Svix webhook signatures with HMAC-SHA256 in Node, and a sample email.bounced webhook event.
+- [Loading glTF with KHR_materials_pbrSpecularGlossiness in three.js](https://repalash.com/blog/khr-materials-pbrspecularglossiness-threejs.md): three.js dropped KHR_materials_pbrSpecularGlossiness; convert spec/gloss glTF materials to metal/rough at load time with a GLTFLoader plugin, in gltf.report, or with gltf-transform.
+- [Force USE_TANGENT in three.js materials](https://repalash.com/blog/threejs-force-usetangent.md): three.js drops tangent attributes when a material like MeshDepthMaterial doesn't need them, causing depth pre-pass z-fighting; a three.js fork flag forces tangents per geometry.
+- [Blogging/Note taking in vitepress](https://repalash.com/blog/vitepress-blogging.md): Links to VitePress blog building blocks: Pagefind search, RSS, tag clouds and tag views, timeline archives, Gitalk comments and example blog themes.
+- [GLSL pow function and NaN](https://repalash.com/blog/glsl-pow-function-nan.md): GLSL pow(x, y) returns NaN when x is negative, or when x is 0 and y is negative; abs or clamp inputs first. A missing clamp caused a rendering artifact in webgi.
+- [CSS Toggles (Codepen list)](https://repalash.com/blog/css-toggle-codepen.md): A list of CodePen CSS toggle switches grouped by style: LED, yin yang, sun/moon, light/dark landscape, glitch, pixels, 8 ball and many more.
+- [Common Unicode symbols for use in terminal](https://repalash.com/blog/common-unicode-for-terminal.md): A copy-paste list of Unicode symbols for terminal output (ticks, crosses, arrows, box-drawing borders, emoji) plus the figures library's symbols with ASCII fallbacks.
+- [Create a new cloudflare worker using API](https://repalash.com/blog/create-cloudflare-worker-api.md): Create a Cloudflare Worker through the API with a multipart upload; ES module scripts need the javascript+module Content-Type. Examples with fetch and the Cloudflare SDK.
+- [Weirdness in JS](https://repalash.com/blog/js-bool-field-access.md): In JavaScript, object keys true, false and null are stored as strings, so a[true], a.true and a['true'] all read the same property; check key types before access.
+- [Mapping a custom domain to Cloudflare R2 bucket using API](https://repalash.com/blog/map-custom-domain-cloudflare-r2-api.md): A zx script that maps a custom domain to a Cloudflare R2 bucket through the Cloudflare API, then adds the CNAME-only access policy the domain also needs.
+- [Setting CORS settings for Cloudflare R2 bucket using API](https://repalash.com/blog/set-cors-cloudflare-r2-api.md): A zx script that sets CORS rules on a Cloudflare R2 bucket through the Cloudflare API, with the required token permission and a fallback message for manual setup.
+- [MacOS Codesign Binaries with Custom Certificates](https://repalash.com/blog/codesign-mac-custom-cert.md): A bash script that codesigns macOS binaries with a certificate other than the logged-in keychain's, using a temporary keychain; useful for CI and multiple local accounts.
+- [Cloudflare Hotlink Protection (403 on Cross-Origin Images)](https://repalash.com/blog/cf-hotlink-cross-origin-images.md): Cloudflare Hotlink Protection (Scrape Shield) returns 403 with no CORS headers on cross-origin gif/ico/jpg/png requests; turn it off per host with a Configuration Rule.
+- [Three HTML Render](https://repalash.com/blog/three-html-render.md): three-html-render renders interactive HTML to a texture in three.js; this entry links to the GitHub repository.
+- [Apple UTI for 3D Model Formats](https://repalash.com/blog/apple-uti-3d-model-formats.md): UTI identifiers for 3D model formats on macOS (glTF, GLB, BIN, FBX, OBJ, MTL), taken from Apple Reality Converter's Info.plist, for registering file types in apps.
+- [fexpr.js](https://repalash.com/blog/fexpr.js.md): fexpr.js ports the fexpr filter expression parser to TypeScript/JS, giving a PocketBase-compatible AST in the browser for building safe SQL or Elasticsearch queries from user input.
+- [Bypass CORS in electron apps](https://repalash.com/blog/electron-app-cors-bypass.md): Bypass CORS in an Electron app by adding Access-Control-Allow-* headers to responses in the main process with session.webRequest.onHeadersReceived.
+- [Script to build Components from svg icons](https://repalash.com/blog/build-icon-components-js.md): A Node script that turns a folder of SVG icons into React, Vue, Svelte and plain SVG components, written for the 13,000+ JetBrains IntelliJ icons.
+- [Render .svelte files directly in the browser](https://repalash.com/blog/svelte-browser-import.md): svelte-browser-import compiles and renders .svelte files directly in the browser without a build step (Svelte 4), meant for demos and development, not production.
+- [Upload/Download from S3 using curl (Signature Version 2)](https://repalash.com/blog/curl-s3-sig-v2.md): An old bash script that uploads and downloads S3 files with curl using the deprecated Signature Version 2 auth; superseded by an rclone-based script.
+- [Upload/Download from S3 CLI (rclone)](https://repalash.com/blog/s3-upload-download-rclone.md): A bash script that uploads or downloads a file to S3 or Cloudflare R2 with rclone, configured through environment variables, including the R2-specific settings.
+- [3dviewer.xyz](https://repalash.com/blog/xyz-3dviewer-launch.md): 3dviewer.xyz is a 3D model viewer for macOS and Windows with QuickLook support, opening gltf, glb, fbx, obj, stl, usdz, blend, 3dm and many more formats.
+- [Supabase Cloudflare project builder](https://repalash.com/blog/supabase-cf-project-builder.md): An archived starter backend for project management apps: Supabase for the database, R2 for files, a Cloudflare Worker proxy and basic Stripe integration.
+- [hdrmap.com - HDR Map Editor](https://repalash.com/blog/hdrmap-hdr-editor-launch.md): hdrmap.com is a web app for creating and editing HDR light maps interactively in 3D, available at editor.hdrmap.com.
+- [uiconfig.js - UI renderer framework to generate UIs from a JSON/ts decorators](https://repalash.com/blog/uiconfig-about.md): uiconfig.js generates UIs from JSON or TypeScript decorators, with Blueprint.js and Tweakpane renderers; threepipe and webgi use it for 3D scene controls.
+- [Example code previewer](https://repalash.com/blog/example-code-previewer.md): A small live code previewer for web pages with syntax highlighting, multiple file tabs and CodePen prefill, loaded from a CDN or the example-code-previewer npm package.
+- [Three Position based dynamics](https://repalash.com/blog/three-pdb-basic.md): three-pbd is a real-time position based dynamics simulation in three.js on the CPU, with a link to a WebGi chain physics demo.
+- [TypeScript and Browser Helpers](https://repalash.com/blog/ts-browser-helpers.md): ts-browser-helpers is a TypeScript utility library for the browser: files, images, canvas, SVG, HTML-to-image, encryption, decorators, serialization, events and URL helpers.
+- [IntelliJ GL Toy](https://repalash.com/blog/intellij-gl-toy.md): IntelliJ GL Toy is an unfinished Shadertoy-like shader runner plugin for JetBrains IDEs such as IntelliJ.
+- [Quickly inspect headers from any API](https://repalash.com/blog/header-inspector-cf-worker.md): A Cloudflare Worker that returns the headers of any URL as JSON with CORS enabled, so a page can check CORS or X-Frame-Options before fetching or iframing a site.
+- [CC0 Textures three.js](https://repalash.com/blog/cc0-textures-threejs.md): A three.js loader that turns cc0textures.com PBR material zips into MeshStandardMaterial or MeshPhysicalMaterial parameters, by direct link or by name search.
+- [Fig3D - Extrude Figma Designs](https://repalash.com/blog/fig3d-figma-plugin.md): Fig3D is a Figma plugin that turns vector graphics into 3D models by extrusion and renders them with progressive shadows.
+- [Open Shaders](https://repalash.com/blog/open-shaders-github.md): Open-Shaders is a GitHub collection of many open source GLSL, HLSL and CG shaders gathered from other authors.
+- [xatlas.js and xatlas-three](https://repalash.com/blog/xatlas-js.md): xatlas.js wraps the xatlas C++ UV unwrapping library as WASM for JavaScript, and xatlas-three uses it to unwrap or pack three.js geometries into lightmap atlases.
+- [YouTrack Workflow - Create Subtasks from TODOs](https://repalash.com/blog/youtrack-workflow-create-subtasks-from-TODOs.md): A YouTrack workflow script, shared as a GitHub gist, that creates subtasks from TODOs.
+- [pacman.py](https://repalash.com/blog/packman.py.md): Starter code for a Pac-Man game written in Python with pygame, shared as a GitHub gist to build on.
+- [CUDA RL Path-tracer](https://repalash.com/blog/rl-pathtracer.md): A Monte Carlo path tracer for CPU (OpenMP) and GPU (CUDA) where rays learn a Q-table over 8 octant directions per bounce to find better indirect lighting paths.
+- [fnsound.py](https://repalash.com/blog/fnsound.py.md): A Python script, shared as a GitHub gist, to control system volume from the function keys on keyboards that have no fn key.
+
+## Projects
+- [jetdiff](https://jetdiff.com): Review code changes the way an IDE shows them: a tree of changed files and whole files side by side, on any device.
+- [Agent Socket](https://agentsocket.dev): Give any AI agent a link to your web app or your browser tab.
+- [teenyapp](https://teenyapp.com): Tell any AI chat to use teenyapp.com, and it builds and publishes a full-stack app for you.
+- [teenybase](https://teenybase.com): Your whole backend in one TypeScript file: schema, auth, access rules, REST API and admin panel.
+- [3dviewer.dev](https://3dviewer.dev): Drop in a 3D file and see it: online, offline, and in macOS Quick Look.
+- [threepipe](https://threepipe.org): A three.js framework with a plugin system for building 3D apps on the web.
+- [mailmint](https://mail.aisocket.dev): Disposable inboxes on your own domain for testing sign-ups. An agent creates an address, then waits for the code.
+- [aibox](https://github.com/blitzdotdev/aibox): Run Claude Code and other coding agents in a Docker sandbox, so you can skip permission prompts safely.
+- [anontun](https://github.com/blitzdotdev/anontun): Put a local port on the internet through your own Cloudflare Worker. No login, no token, and WebSockets work end to end.
+- [Cloudflare simulators](https://github.com/teenybase/cf-wfp-simulator): The Cloudflare REST API and Workers for Platforms, running on your laptop. No account, no network, no quotas.
+- [uiconfig.js](https://github.com/repalash/uiconfig.js): Generate UIs from JSON or TypeScript decorators, with renderers for Tweakpane, Blueprint, React and shadcn.
+- [three-html-render](https://github.com/repalash/three-html-render): Render interactive HTML to a texture in three.js; now a polyfill for the WICG HTML-in-Canvas API.
+- [ts-browser-helpers](https://github.com/repalash/ts-browser-helpers): TypeScript helpers for the browser: files, images, canvas, SVG, HTML to image, decorators and more.
+- [xatlas.js and xatlas-three](https://github.com/repalash/xatlas.js): The xatlas UV unwrapping library compiled to WASM, and a three.js module that unwraps and packs geometries.
+- [release-tools](https://github.com/repalash/release-tools): npm publishing with no stored token (OIDC trusted publishing) and a Discord approval gate.
+
+## Optional
+- [iJewel3D](https://ijewel3d.com): 3D and rendering products for the fashion and jewellery industries.
+- [WebGi SDK](https://webgi.dev): A framework for photo-real 3D viewers and configurators in web e-commerce.
+- [Shaders App](https://shaders.app): Figma for shaders: create and share VFX graphs, shaders and render pipelines on an infinite canvas with a node editor.
+- [RealVol](https://realvol.in): Real-time medical visualisation for virtual and augmented reality.
+- [Pixotronics](https://pixotronics.com): A consultancy team building graphics algorithms and frameworks.
+- [Mouve](https://mouve.app): iOS and Android apps for making animated social media stories and short videos offline, from templates.
+- [BlitzOS](https://repalash.com/projects#p-blitzos): Cloud workspaces for a company's AI agents, built with friends at blitz.dev.
