@@ -83,13 +83,13 @@ Every post has a Markdown copy: add `.md` to its URL (for example https://repala
 - [mailmint](https://mail.aisocket.dev): Disposable inboxes on your own domain for testing sign-ups. An agent creates an address, then waits for the code.
 - [Cloudflare simulators](https://github.com/teenybase/cf-wfp-simulator): The Cloudflare REST API and Workers for Platforms, running on your laptop. No account, no network, no quotas.
 - [3dviewer.dev](https://3dviewer.dev): Drop in a 3D file and see it: online, offline, and in macOS Quick Look.
+- [anontun](https://anontun.aisocket.dev): Put a local port on the internet through your own Cloudflare Worker. No login, no token, and WebSockets work end to end.
 - [aibox](https://github.com/blitzdotdev/aibox): Run Claude Code and other coding agents in a Docker sandbox, so you can skip permission prompts safely.
-- [anontun](https://github.com/blitzdotdev/anontun): Put a local port on the internet through your own Cloudflare Worker. No login, no token, and WebSockets work end to end.
-- [uiconfig.js](https://github.com/repalash/uiconfig.js): Generate UIs from JSON or TypeScript decorators, with renderers for Tweakpane, Blueprint, React and shadcn.
-- [three-html-render](https://github.com/repalash/three-html-render): Render interactive HTML to a texture in three.js; now a polyfill for the WICG HTML-in-Canvas API.
-- [ts-browser-helpers](https://github.com/repalash/ts-browser-helpers): TypeScript helpers for the browser: files, images, canvas, SVG, HTML to image, decorators and more.
+- [uiconfig.js](https://repalash.com/uiconfig.js/): Generate UIs from JSON or TypeScript decorators, with renderers for Tweakpane, Blueprint, React and shadcn.
+- [three-html-render](https://repalash.com/three-html-render/): Render interactive HTML to a texture in three.js; now a polyfill for the WICG HTML-in-Canvas API.
 - [xatlas.js and xatlas-three](https://github.com/repalash/xatlas.js): The xatlas UV unwrapping library compiled to WASM, and a three.js module that unwraps and packs geometries.
 - [release-tools](https://github.com/repalash/release-tools): npm publishing with no stored token (OIDC trusted publishing) and a Discord approval gate.
+- [ts-browser-helpers](https://github.com/repalash/ts-browser-helpers): TypeScript helpers for the browser: files, images, canvas, SVG, HTML to image, decorators and more.
 
 ## Optional
 - [BlitzOS](https://repalash.com/projects#p-blitzos): Cloud workspaces for a company's AI agents, built with friends at blitz.dev.

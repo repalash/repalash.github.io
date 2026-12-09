@@ -3951,7 +3951,7 @@ uiconfig-tweakpane - Tweakpane renderer for uiconfig.js - &lt;a href=&quot;https
 &lt;p&gt;Github &lt;a href=&quot;https://repalash.com/example-code-previewer/&quot;&gt;https://repalash.com/example-code-previewer/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://www.npmjs.com/package/example-code-previewer&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/v/example-code-previewer.svg&quot; alt=&quot;NPM Package&quot;&gt;&lt;/a&gt;
 &lt;a href=&quot;https://opensource.org/licenses/MIT&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-MIT-yellow.svg&quot; alt=&quot;License: MIT&quot;&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/repalash/example-code-previewer/master/examples/hero-image.jpg&quot; alt=&quot;Example code viewer&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
 &lt;p&gt;A minimal code viewer for html with support for syntax highlighting, multiple files, codepen prefill.&lt;/p&gt;
 &lt;p&gt;Source code on Github: &lt;a href=&quot;https://github.com/repalash/example-code-previewer/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;https://github.com/repalash/example-code-previewer/&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id=&quot;demo&quot;&gt;Demo&lt;/h2&gt;
@@ -4733,7 +4733,7 @@ uiconfig-tweakpane - Tweakpane renderer for uiconfig.js - &lt;a href=&quot;https
 &lt;h3 id=&quot;pbr-material-loader-from-cc0textures&quot;&gt;PBR Material loader from cc0textures.&lt;/h3&gt;
 &lt;p&gt;Demo -
 &lt;a href=&quot;https://repalash.github.io/cc0textures-threejs/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;https://repalash.github.io/cc0textures-threejs/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/repalash/cc0textures-threejs/master/example/demo1.png&quot; alt=&quot;alt text&quot; title=&quot;Metal&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
 &lt;p&gt;Browse over 1000 PBR materials from cc0textures.com and use as &lt;code&gt;MeshStandardMaterial&lt;/code&gt; or &lt;code&gt;MeshStandardMaterial&lt;/code&gt; in three.js.&lt;/p&gt;
 &lt;h2 id=&quot;usage&quot;&gt;Usage&lt;/h2&gt;
 &lt;p&gt;Copy the files &lt;a href=&quot;https://raw.githubusercontent.com/repalash/cc0textures-threejs/master/src/cc0_threejs_loader.js&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;cc0_threejs_loader.js&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/repalash/cc0textures-threejs/master/src/cc0textures_helper.js&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;cc0textures_helper.js&lt;/a&gt; to your project.&lt;/p&gt;
@@ -4796,7 +4796,7 @@ Code on &lt;a href=&quot;https://gist.github.com/repalash/bc90c4dd6e65a102ab0618
 &lt;p&gt;CUDA based renderer optionally uses Reinforcement Learning (&lt;strong&gt;based on ideas from NVIDIA paper&lt;/strong&gt;: &lt;a href=&quot;https://arxiv.org/abs/1701.07403&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; aria-describedby=&quot;new-tab&quot;&gt;Learning Light Transport the reinforced way&lt;/a&gt;).&lt;/p&gt;
 &lt;p&gt;RL assumes that every ray has 8 actions available to choose from in each bounce(based on the 8 octants). So a QTable is built upon that and the most optimum path is chosen. With time, the rays learn the best path to take to reach the light source. Since this is online Reinforcement Learning, there is no training period and the values converge pretty fast.&lt;/p&gt;
 &lt;h2 id=&quot;renders&quot;&gt;Renders&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/repalash/CUDAPathTracerRL/master/images/image_2.PNG&quot; alt=&quot;Render 1&quot;&gt;
+&lt;p&gt;
 &lt;img src=&quot;https://raw.githubusercontent.com/repalash/CUDAPathTracerRL/master/images/image_1.PNG&quot; alt=&quot;Render 1&quot;&gt;
 &lt;img src=&quot;https://raw.githubusercontent.com/repalash/CUDAPathTracerRL/master/images/image_4.PNG&quot; alt=&quot;Render 1&quot;&gt;
 &lt;img src=&quot;https://raw.githubusercontent.com/repalash/CUDAPathTracerRL/master/images/image_3.PNG&quot; alt=&quot;Render 1&quot;&gt;&lt;/p&gt;
