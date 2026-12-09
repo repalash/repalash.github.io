@@ -6,7 +6,7 @@ Every post has a Markdown copy: add `.md` to its URL (for example https://repala
 
 ## Pages
 - [About](https://repalash.com/about): who Palash Bansal is and what he works on
-- [Projects](https://repalash.com/projects): current and earlier projects with links
+- [Projects](https://repalash.com/projects): main work, current tools and libraries, with links
 - [Writing](https://repalash.com/blog): every post and short note by year, with tags
 - [RSS](https://repalash.com/rss.xml): the feed, with full posts
 - [Search index](https://repalash.com/search.json): every post, note, tag, project and page as JSON (title, URL, kind)
@@ -69,16 +69,22 @@ Every post has a Markdown copy: add `.md` to its URL (for example https://repala
 - [fnsound.py](https://repalash.com/blog/fnsound.py.md): A Python script, shared as a GitHub gist, to control system volume from the function keys on keyboards that have no fn key.
 
 ## Projects
-- [jetdiff](https://jetdiff.com): Review code changes the way an IDE shows them: a tree of changed files and whole files side by side, on any device.
+- [iJewel3D](https://ijewel3d.com): 3D and rendering products for the fashion and jewellery industries.
+- [Shaders App](https://shaders.app): Figma for shaders: create and share VFX graphs, shaders and render pipelines on an infinite canvas with a node editor.
+- [threepipe](https://threepipe.org): A three.js framework with a plugin system for building 3D apps on the web.
+- [RealVol](https://realvol.in): Real-time medical visualisation for virtual and augmented reality.
+- [WebGi SDK](https://webgi.dev): A framework for photo-real 3D viewers and configurators in web e-commerce.
+- [Pixotronics](https://pixotronics.com): A consultancy team building graphics algorithms and frameworks.
+- [Mouve](https://mouve.app): iOS and Android apps for making animated social media stories and short videos offline, from templates.
 - [Agent Socket](https://agentsocket.dev): Give any AI agent a link to your web app or your browser tab.
 - [teenyapp](https://teenyapp.com): Tell any AI chat to use teenyapp.com, and it builds and publishes a full-stack app for you.
 - [teenybase](https://teenybase.com): Your whole backend in one TypeScript file: schema, auth, access rules, REST API and admin panel.
-- [3dviewer.dev](https://3dviewer.dev): Drop in a 3D file and see it: online, offline, and in macOS Quick Look.
-- [threepipe](https://threepipe.org): A three.js framework with a plugin system for building 3D apps on the web.
+- [jetdiff](https://jetdiff.com): Review code changes the way an IDE shows them: a tree of changed files and whole files side by side, on any device.
 - [mailmint](https://mail.aisocket.dev): Disposable inboxes on your own domain for testing sign-ups. An agent creates an address, then waits for the code.
+- [Cloudflare simulators](https://github.com/teenybase/cf-wfp-simulator): The Cloudflare REST API and Workers for Platforms, running on your laptop. No account, no network, no quotas.
+- [3dviewer.dev](https://3dviewer.dev): Drop in a 3D file and see it: online, offline, and in macOS Quick Look.
 - [aibox](https://github.com/blitzdotdev/aibox): Run Claude Code and other coding agents in a Docker sandbox, so you can skip permission prompts safely.
 - [anontun](https://github.com/blitzdotdev/anontun): Put a local port on the internet through your own Cloudflare Worker. No login, no token, and WebSockets work end to end.
-- [Cloudflare simulators](https://github.com/teenybase/cf-wfp-simulator): The Cloudflare REST API and Workers for Platforms, running on your laptop. No account, no network, no quotas.
 - [uiconfig.js](https://github.com/repalash/uiconfig.js): Generate UIs from JSON or TypeScript decorators, with renderers for Tweakpane, Blueprint, React and shadcn.
 - [three-html-render](https://github.com/repalash/three-html-render): Render interactive HTML to a texture in three.js; now a polyfill for the WICG HTML-in-Canvas API.
 - [ts-browser-helpers](https://github.com/repalash/ts-browser-helpers): TypeScript helpers for the browser: files, images, canvas, SVG, HTML to image, decorators and more.
@@ -86,10 +92,4 @@ Every post has a Markdown copy: add `.md` to its URL (for example https://repala
 - [release-tools](https://github.com/repalash/release-tools): npm publishing with no stored token (OIDC trusted publishing) and a Discord approval gate.
 
 ## Optional
-- [iJewel3D](https://ijewel3d.com): 3D and rendering products for the fashion and jewellery industries.
-- [WebGi SDK](https://webgi.dev): A framework for photo-real 3D viewers and configurators in web e-commerce.
-- [Shaders App](https://shaders.app): Figma for shaders: create and share VFX graphs, shaders and render pipelines on an infinite canvas with a node editor.
-- [RealVol](https://realvol.in): Real-time medical visualisation for virtual and augmented reality.
-- [Pixotronics](https://pixotronics.com): A consultancy team building graphics algorithms and frameworks.
-- [Mouve](https://mouve.app): iOS and Android apps for making animated social media stories and short videos offline, from templates.
 - [BlitzOS](https://repalash.com/projects#p-blitzos): Cloud workspaces for a company's AI agents, built with friends at blitz.dev.
